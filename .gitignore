@@ -1,0 +1,29 @@
+# Build & packaging outputs
+/build*/
+/out/
+/dist/
+.vscode/
+.idea/
+
+# Python / cache
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Raw/customer 3D mesh & scene binaries (never commit customer assets)
+*.stl
+*.STL
+*.obj
+*.OBJ
+*.3mf
+*.ply
+*.PLY
+*.lys
+*.kys
+*.lyt
+*.npz
+*.blend
+*.ztl
+*.ma
+*.mb
